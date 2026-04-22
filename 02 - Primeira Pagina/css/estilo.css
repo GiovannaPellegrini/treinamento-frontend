@@ -1,0 +1,96 @@
+/*##############CORPO##############*/
+body{
+    font-family: Arial, Helvetica, sans-serif ;
+    margin: 0;
+    padding: 0;
+}
+
+/*##############CABEÇA##############*/
+.header{
+    background-color: #dfdfdf;
+    padding: 10px;
+    /* padding: 5px 10px 15px 20px; Sentido horário */
+    text-align: center;
+}
+
+/*##############MENU##############*/
+.nav-menu{
+    display: flex;
+    background-color: #333;
+}
+
+.nav-menu a{
+    color: white;
+    text-decoration: none;
+    padding: 14px 10px;
+    display: block;
+    text-align: center;
+    float: left;
+    display: block;
+}
+
+
+.nav-menu a:hover{
+    background-color: #eeeeeeee;
+    color:black;
+}
+
+
+/*##############CONTEUDO##############*/
+.content{
+    padding: 20px;
+}
+
+
+/*##############FOOTER##############*/
+.footer{
+    background-color: #dad9d9;
+    text-align: center;
+    padding: 10px;
+    bottom: 0;
+    width: 100%;
+    position: fixed;
+}
+
+/*#############FORMULARIO#############*/
+.form-group{
+    margin-bottom: 15px;
+}
+
+label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+input{
+    width: 600px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+textarea{
+    width: 300px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+button{
+    padding: 10px;
+    border: 0px;
+    background: #333;
+    color: white;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+button:hover{
+    background: #727272;
+    color: rgb(0,0, 0);
+    cursor: pointer;
+}
+
+

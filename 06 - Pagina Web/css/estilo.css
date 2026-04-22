@@ -1,0 +1,162 @@
+body{
+    margin: 0; /*Remove as margens padrões do navegador*/
+    font-family: Arial, Helvetica, sans-serif; /*fonte da letra*/
+    background: #333; /*Cor de fundo*/
+    color: #fff; /*Cor da fonte*/
+    font-size: 1.1em; /*Tamanho da fonte*/
+    line-height: 1.5; /*Espaçamento entre as linhas*/
+    text-align: center; /*Alinhamento do texto*/
+}
+
+img{
+    display: block; /*Ocupa toda a larguraa disponivel*/
+    width: 100%; /*Tamanho da imagem ajustado a largura da página*/
+    height: auto; /*Ajusta a altura proprocionalmente a largura da página*/
+}
+
+#cabecalho{
+    min-height: 450px;
+    color: #fff;
+    text-align: center;
+}
+
+/*Cabeçalho*/
+#cabecalho h1{
+    padding-top: 100px; /*Espaço interno na parte de cima*/
+    padding-bottom: 0; /*Espaço interno na parte de baixo'*/
+}
+
+#cabecalho .content-wrap,
+#sessao-a .content-wrap{
+    padding: 0 1.5em; /*Espaçamento interno*/
+}
+
+#cabecalho .bg-image{
+    position: absolute; 
+    background: #333 
+    url(../imagens/bg-cabecalho.jpg); /*Imagem de fundo*/
+    background-position: center;  /*Posicionamento da imagem*/ 
+    background-repeat: no-repeat; /*Não repete a imagem*/ 
+    background-size: cover; /*Ajusta a imagem ao tamanho do elemento*/
+    width: 100%; /*Largura do elemento*/ 
+    height: 450px; /*Altura do elemento*/
+    z-index: -1; /*Posiciona atrás do conteúdo*/
+    opacity: 0.4; /*Transparência da imagem*/
+}
+
+.btn{
+    display: inline-block; /*Exibe o elemento como bloco*/
+    background: #333; /*Cor de fundo*/
+    color: #fff; /*Cor da fonte*/
+    text-decoration: none; /*Remove a decoração do link*/
+    padding: 1em 2em; /*Espaçamento Interno*/
+    border: 1px solid #666; /*Borda*/
+    margin: 0.5em 0; /*Margem*/
+}
+
+.btn:hover{
+    background: #eaeaea; /*Cor de fundo ao passar o mouse*/
+    color: #333; /*Cor da fonte ao passar o mouse*/
+}
+
+/* Sessão A */
+#sessao-a{
+    background: #eaeaea;
+    color: #333;
+    padding-bottom: 2em;
+}
+
+/* Sessão B */
+#sessao-b{
+    padding-bottom: 2em 1em 1em;
+}
+
+#sessao-b ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#sessao-b li{
+    margin-bottom: 1em;
+    background: #fff;
+    color: #333;
+}
+
+.card-content{
+    padding: 1.5em;
+}
+
+/* Sessão C */
+#sessao-c{
+    background: #fff;
+    color: #333;
+    padding: 2em;
+}
+
+/* Sessão D */
+#sessao-d .box:first-child{
+    color: white;
+    background: #2690d4;
+}
+#sessao-d .box{
+    background: #333;
+    color: #fff;
+}
+
+
+/* Footer */
+#main-footer{
+    padding: 2em;
+    background: #000;
+    color: #fff;
+    text-align: center;
+}
+
+#main-footer a{
+    color: #2690d4;
+    text-decoration: none;
+}
+
+/* Media Querie */
+@media(min-width: 700px){
+
+    .grid{
+        display: grid;
+        grid-template-columns: 1fr repeat(2, minmax(auto, em)) 1fr; /*Cria 3 colunas*/
+    }
+
+    #sessao-a .content-text{
+        columns: 2; /*Divide o texto em 2 colunas*/
+        column-gap: 2em; /*Espaçamento entre as colunas*/
+    }
+
+    #sessao-a .content-text p{
+        padding-top:0; /*Remove o espaçamento do topo do parágrafo*/
+    }
+
+    .content-wrap, #sessao-b ul{
+        grid-column: 2/1; /*Ocupa da coluna 2 a 4*/
+    }
+
+    #sessao-b ul{
+        display: flex; /*Exibe como flex*/
+        justify-content: space-around; /*Espaçamento entre os elementos*/
+    }
+
+    #sessao-b li{
+        width: 31%;/*Largura do elemento*/
+    }
+
+    .box{
+        grid-column:span 2  /*Ocupa 2 colunas*/
+    }
+
+    
+}
+
+
+
+
+
+

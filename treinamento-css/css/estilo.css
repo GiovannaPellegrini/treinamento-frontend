@@ -1,0 +1,24 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    color: darkred;
+}
+
+/*Formatação direto no elemento html*/
+h1{
+    color: palevioletred;
+    font-size: 30px;
+}
+
+/*Formatação por classe*/
+.lista{
+}
+
+/*Formatação por id*/
+#sub-titulo{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+}
+
+.texto-vermelho{
+    color: red;
+}

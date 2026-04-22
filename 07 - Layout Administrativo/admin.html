@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt_br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DocumentDashboarde Administrativo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+    <div class="sidebar">
+
+        <div class="logo"></div>
+
+        <ul class="menu">
+
+            <li class="active">
+                <a href="#">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <span>Dashboard</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fas fa-user"></i>
+                    <span>Perfil</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fas fa-chart-bar"></i>
+                    <span>Estatísticas</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Carreiras</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fas fa-question-circle"></i>
+                    <span>FAQ</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fas fa-star"></i>
+                    <span>Depoimentos</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fas fa-cog"></i>
+                    <span>Configurações</span>
+                </a>
+            </li>
+
+            <li class="logout">
+                <a href="#">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Sair</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+
+        <div class="hearder-wrapper">
+            <div class="header-tittle">
+                <span>Principal</span>
+                <h2>Dashboard</h2>
+            </div>
+
+            <div class="user-info">
+
+                <div class="search-box">
+                    <i class="fa solid fa-search"></i>
+                    <input type="text" placeholder="Pesquisar...">
+                </div>
+
+                <img src="imagens/UserFeminino.png" alt="">
+
+            </div>
+
+        </div>
+
+        <div class="card-container">
+
+            <h3 class="main-title">Dia de hoje</h3>
+
+            <div class="card-wrapper">
+                <div class="card-pagamento light-red">
+                    <div class="card-header">
+                        <div class="amount">
+                           <span class="title">Valor Pagamento</span>
+                           <span class="amount-value">R$730,00</span>
+                        </div>
+                        <i class="fas fa-dollar-sign icon"></i>
+                    </div>
+                    <span class="card-detail">**** **** **** 8874</span>
+                </div>
+                
+                <div class="card-pagamento light-green">
+                    <div class="card-header">
+                        <div class="amount">
+                            <span class="title">Recebimentos</span>
+                            <span class="amount-value">R$820,00</span>
+                        </div>
+                        <i class="fas fa-list icon dark-green"></i>
+                    </div>
+                    <span class="card-detail">**** **** **** 8874</span>
+                </div>
+                
+                <div class="card-pagamento light-blue">
+                    <div class="card-header">
+                        <div class="amount">
+                            <span class="title">Valores Processados</span>
+                            <span class="amount-value">R$1500,00</span>
+                        </div>
+                        <i class="fas fa-list icon dark-blue"></i>
+                    </div>
+                    <span class="card-detail">**** **** **** 8874</span>
+                </div>
+                
+                <div class="card-pagamento light-purple">
+                    <div class="card-header">
+                        <div class="amount">
+                            <span class="title">Despesas c/ Pessoal</span>
+                            <span class="amount-value">R$1500,00</span>
+                        </div>
+                        <i class="fas fa-list icon dark-purple"></i>
+                    </div>
+                    <span class="card-detail">**** **** **** 8874</span>
+                </div>
+
+                <div class="tabular-wrapper">
+                    <h3 class="main-title">Dados Financeiros</h3>
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Data</th>
+                                    <th>Descrição</th>
+                                    <th>Tipo de Transição</th>
+                                    <th>Valor</th>
+                                    <th>Categoria</th>
+                                    <th>Status</th>
+                                    <th>Ação</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>01/02/2024</td>
+                                    <td>Pagamento Fornecedor</td>
+                                    <td>Saída</td>
+                                    <td>R$ 347,85</td>
+                                    <td>Despesas Variáveis</td>
+                                    <td>Pago</td>
+                                    <td><button>Editar</button></td>
+                                </tr>
+                            </tbody>
+                            <tfoot>
+                                <tr>
+                                    <td colspan="7">Total R$ 1780,00</td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

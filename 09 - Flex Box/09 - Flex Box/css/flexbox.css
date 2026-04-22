@@ -1,0 +1,71 @@
+body{
+    padding-bottom: 500px;
+}
+
+.container{
+    background-color: #eee;
+    border: 2px solid red;
+    padding: 15px;
+    height: 300px;
+    display: flex;
+    justify-content: space-between;/*Alinhamento horizontal*/
+    align-items: center;
+    flex-wrap: wrap; /*Quebra de linhas*/
+}
+
+.item{
+    background-color: #ccc;
+    border: 2px solid blue;
+    height: 50px;
+    width: 50px;
+}
+
+.box{
+    background-color: #ccc;
+    border: 2px solid blue;
+    height: 50px;
+    /* flex-basis: 100px;
+    flex-grow: 1;
+    flex-shrink: 1;
+    */
+    flex: 1 1 100px; /*flex-grow, flex-shrink, flex-basis*/
+}
+
+ /* #item-1{
+    flex-grow: 2; Cresce proporcionalmente a outro elemento
+}
+
+#item-2,
+#item-3{
+    flex-grow: 1;
+}
+
+#item-2{
+    flex-basis: 100px;
+}  */
+
+#item-3{
+    flex-shrink: 2; /*Diminui proporcionalmente a outro elemento*/
+}
+
+#item-2{
+    order: 1;
+}
+
+#item-3{
+    order: 2;
+}
+
+#item-1{
+    order: 3;
+}
+
+
+
+
+
+/*Variaveis*/
+/*:root{
+    --cor-primaria: #ff0000;
+}
+*/
